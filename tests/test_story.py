@@ -1,10 +1,12 @@
 """The checked-in prompts have to tell the per-candidate story on this fixture."""
 
 import json
+from pathlib import Path
 
 from goldeval.compare import compare_records
 from goldeval.runner import execute
-from tests.conftest import ROOT
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def _run(prompt: str):

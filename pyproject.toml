@@ -43,4 +43,4 @@ src = ["src", "tests", "examples"]
 select = ["E", "F", "I", "UP", "B"]
 
 [tool.ruff.lint.isort]
-known-first-party = ["goldeval", "tests"]
+known-first-party = ["goldeval"]

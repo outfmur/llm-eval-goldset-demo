@@ -1,5 +1,8 @@
+from pathlib import Path
+
 from goldeval.cli import main
-from tests.conftest import ROOT
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_run_report_and_compare_round_trip(tmp_path):

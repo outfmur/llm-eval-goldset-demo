@@ -1,7 +1,9 @@
 import json
+from pathlib import Path
 
 from goldeval.adapter import load_external, write_jsonl
-from tests.conftest import ROOT
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_example_csv_becomes_prediction_jsonl(tmp_path):

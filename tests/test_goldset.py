@@ -1,5 +1,6 @@
 import json
 from collections import Counter, defaultdict
+from pathlib import Path
 
 import pytest
 
@@ -13,8 +14,8 @@ from goldeval.goldset import (
     verify_sources,
 )
 from goldeval.rubric import derive_grade
-from tests.conftest import ROOT
 
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
 
