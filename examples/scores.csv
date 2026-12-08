@@ -1,0 +1,4 @@
+pair_id,score,grade,scorer,model_version,prompt_version,resume_version,required_hit
+p-example-001,82,H,export,matcher-0.1,prompt-a,resume-1,1.0
+p-example-002,61,M,export,matcher-0.1,prompt-a,resume-1,0.67
+p-example-003,28,,export,matcher-0.1,prompt-a,resume-1,0.0

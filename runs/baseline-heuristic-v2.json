@@ -1,0 +1,4017 @@
+{
+  "schema_version": 1,
+  "kind": "goldeval-run",
+  "goldeval_version": "0.1.0",
+  "created_at": "2026-12-08T10:22:22+00:00",
+  "scorer": "heuristic",
+  "model_version": "heuristic-rubric@1",
+  "prompt_path": "prompts/v2.txt",
+  "prompt_version": "v2",
+  "prompt_sha256": "fb461ed1b836f5fdc9702612b793cadc7784813806476a3211f47d88bf2e4b0b",
+  "gold_path": "data/goldset.jsonl",
+  "gold_sha256": "c68f9973e8e94788ea4979967050fcf3f8f38d0ef0e3cc82c2038cfcbcbbcca3",
+  "grade_source": "model",
+  "grade_thresholds": null,
+  "noise_floor": {
+    "n": 90,
+    "score_mae": 0.0,
+    "score_exact_agreement": 1.0,
+    "grade_agreement": 1.0
+  },
+  "metrics": {
+    "grade_source": "model",
+    "pooled": {
+      "n": 90,
+      "n_good": 42,
+      "n_grade_n": 24,
+      "accuracy": 0.9555555555555556,
+      "macro_f1": 0.958041958041958,
+      "kappa_quadratic": 0.9347826086956522,
+      "concordance": 0.9603174603174603,
+      "spearman": 0.9310015287429879,
+      "calibration_mae": null,
+      "per_class": [
+        {
+          "label": "N",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        {
+          "label": "L",
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "f1": 0.9090909090909091,
+          "support": 24
+        },
+        {
+          "label": "M",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 18
+        },
+        {
+          "label": "H",
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.923076923076923,
+          "support": 24
+        }
+      ],
+      "confusion": {
+        "labels": [
+          "N",
+          "L",
+          "M",
+          "H"
+        ],
+        "matrix": [
+          [
+            24,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            20,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            24
+          ]
+        ]
+      },
+      "at_k": [
+        {
+          "k": 5,
+          "good_share": 1.0,
+          "good_capture": 0.11904761904761904,
+          "n_count": 0
+        },
+        {
+          "k": 10,
+          "good_share": 1.0,
+          "good_capture": 0.23809523809523808,
+          "n_count": 0
+        },
+        {
+          "k": 20,
+          "good_share": 1.0,
+          "good_capture": 0.47619047619047616,
+          "n_count": 0
+        }
+      ]
+    },
+    "dev": {
+      "n": 66,
+      "n_good": 30,
+      "n_grade_n": 18,
+      "accuracy": 0.9696969696969697,
+      "macro_f1": 0.9721362229102167,
+      "kappa_quadratic": 0.9558232931726908,
+      "concordance": 0.9740740740740741,
+      "spearman": 0.9546952436201528,
+      "calibration_mae": null,
+      "per_class": [
+        {
+          "label": "N",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 18
+        },
+        {
+          "label": "L",
+          "precision": 1.0,
+          "recall": 0.8888888888888888,
+          "f1": 0.9411764705882353,
+          "support": 18
+        },
+        {
+          "label": "M",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12
+        },
+        {
+          "label": "H",
+          "precision": 0.9,
+          "recall": 1.0,
+          "f1": 0.9473684210526316,
+          "support": 18
+        }
+      ],
+      "confusion": {
+        "labels": [
+          "N",
+          "L",
+          "M",
+          "H"
+        ],
+        "matrix": [
+          [
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            16,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            18
+          ]
+        ]
+      },
+      "at_k": [
+        {
+          "k": 5,
+          "good_share": 1.0,
+          "good_capture": 0.16666666666666666,
+          "n_count": 0
+        },
+        {
+          "k": 10,
+          "good_share": 1.0,
+          "good_capture": 0.3333333333333333,
+          "n_count": 0
+        },
+        {
+          "k": 20,
+          "good_share": 0.9,
+          "good_capture": 0.6,
+          "n_count": 0
+        }
+      ]
+    },
+    "holdout": {
+      "n": 24,
+      "n_good": 12,
+      "n_grade_n": 6,
+      "accuracy": 0.9166666666666666,
+      "macro_f1": 0.9142857142857143,
+      "kappa_quadratic": 0.875,
+      "concordance": 0.9166666666666666,
+      "spearman": 0.8618916073713346,
+      "calibration_mae": null,
+      "per_class": [
+        {
+          "label": "N",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": "L",
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 6
+        },
+        {
+          "label": "M",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": "H",
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571,
+          "support": 6
+        }
+      ],
+      "confusion": {
+        "labels": [
+          "N",
+          "L",
+          "M",
+          "H"
+        ],
+        "matrix": [
+          [
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "at_k": [
+        {
+          "k": 5,
+          "good_share": 1.0,
+          "good_capture": 0.4166666666666667,
+          "n_count": 0
+        },
+        {
+          "k": 10,
+          "good_share": 0.8,
+          "good_capture": 0.6666666666666666,
+          "n_count": 0
+        },
+        {
+          "k": 20,
+          "good_share": 0.6,
+          "good_capture": 1.0,
+          "n_count": 2
+        }
+      ]
+    },
+    "grader_kappa_quadratic": 0.9330954504906334,
+    "per_candidate": [
+      {
+        "candidate_id": "c-grad",
+        "grader_kappa_quadratic": 0.9330954504906334,
+        "overall": {
+          "n": 30,
+          "n_good": 14,
+          "n_grade_n": 8,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "kappa_quadratic": 1.0,
+          "concordance": 1.0,
+          "spearman": 0.9864953056016528,
+          "calibration_mae": null,
+          "per_class": [
+            {
+              "label": "N",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 8
+            },
+            {
+              "label": "L",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 8
+            },
+            {
+              "label": "M",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 6
+            },
+            {
+              "label": "H",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 8
+            }
+          ],
+          "confusion": {
+            "labels": [
+              "N",
+              "L",
+              "M",
+              "H"
+            ],
+            "matrix": [
+              [
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                8
+              ]
+            ]
+          },
+          "at_k": [
+            {
+              "k": 5,
+              "good_share": 1.0,
+              "good_capture": 0.35714285714285715,
+              "n_count": 0
+            },
+            {
+              "k": 10,
+              "good_share": 1.0,
+              "good_capture": 0.7142857142857143,
+              "n_count": 0
+            },
+            {
+              "k": 20,
+              "good_share": 0.7,
+              "good_capture": 1.0,
+              "n_count": 0
+            }
+          ]
+        },
+        "dev": {
+          "n": 22,
+          "n_good": 10,
+          "n_grade_n": 6,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "kappa_quadratic": 1.0,
+          "concordance": 1.0,
+          "spearman": 0.99047597347358,
+          "calibration_mae": null,
+          "per_class": [
+            {
+              "label": "N",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 6
+            },
+            {
+              "label": "L",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 6
+            },
+            {
+              "label": "M",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 4
+            },
+            {
+              "label": "H",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 6
+            }
+          ],
+          "confusion": {
+            "labels": [
+              "N",
+              "L",
+              "M",
+              "H"
+            ],
+            "matrix": [
+              [
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6
+              ]
+            ]
+          },
+          "at_k": [
+            {
+              "k": 5,
+              "good_share": 1.0,
+              "good_capture": 0.5,
+              "n_count": 0
+            },
+            {
+              "k": 10,
+              "good_share": 1.0,
+              "good_capture": 1.0,
+              "n_count": 0
+            },
+            {
+              "k": 20,
+              "good_share": 0.5,
+              "good_capture": 1.0,
+              "n_count": 4
+            }
+          ]
+        },
+        "holdout": {
+          "n": 8,
+          "n_good": 4,
+          "n_grade_n": 2,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "kappa_quadratic": 1.0,
+          "concordance": 1.0,
+          "spearman": 0.9938079899999065,
+          "calibration_mae": null,
+          "per_class": [
+            {
+              "label": "N",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            {
+              "label": "L",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            {
+              "label": "M",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            {
+              "label": "H",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            }
+          ],
+          "confusion": {
+            "labels": [
+              "N",
+              "L",
+              "M",
+              "H"
+            ],
+            "matrix": [
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          "at_k": [
+            {
+              "k": 5,
+              "good_share": 0.8,
+              "good_capture": 1.0,
+              "n_count": 0
+            },
+            {
+              "k": 10,
+              "good_share": 0.5,
+              "good_capture": 1.0,
+              "n_count": 2
+            },
+            {
+              "k": 20,
+              "good_share": 0.5,
+              "good_capture": 1.0,
+              "n_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "candidate_id": "c-ml",
+        "grader_kappa_quadratic": 0.9330954504906334,
+        "overall": {
+          "n": 30,
+          "n_good": 14,
+          "n_grade_n": 8,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "kappa_quadratic": 1.0,
+          "concordance": 1.0,
+          "spearman": 0.9892444850302632,
+          "calibration_mae": null,
+          "per_class": [
+            {
+              "label": "N",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 8
+            },
+            {
+              "label": "L",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 8
+            },
+            {
+              "label": "M",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 6
+            },
+            {
+              "label": "H",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 8
+            }
+          ],
+          "confusion": {
+            "labels": [
+              "N",
+              "L",
+              "M",
+              "H"
+            ],
+            "matrix": [
+              [
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                8
+              ]
+            ]
+          },
+          "at_k": [
+            {
+              "k": 5,
+              "good_share": 1.0,
+              "good_capture": 0.35714285714285715,
+              "n_count": 0
+            },
+            {
+              "k": 10,
+              "good_share": 1.0,
+              "good_capture": 0.7142857142857143,
+              "n_count": 0
+            },
+            {
+              "k": 20,
+              "good_share": 0.7,
+              "good_capture": 1.0,
+              "n_count": 0
+            }
+          ]
+        },
+        "dev": {
+          "n": 22,
+          "n_good": 10,
+          "n_grade_n": 6,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "kappa_quadratic": 1.0,
+          "concordance": 1.0,
+          "spearman": 0.992831448793946,
+          "calibration_mae": null,
+          "per_class": [
+            {
+              "label": "N",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 6
+            },
+            {
+              "label": "L",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 6
+            },
+            {
+              "label": "M",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 4
+            },
+            {
+              "label": "H",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 6
+            }
+          ],
+          "confusion": {
+            "labels": [
+              "N",
+              "L",
+              "M",
+              "H"
+            ],
+            "matrix": [
+              [
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6
+              ]
+            ]
+          },
+          "at_k": [
+            {
+              "k": 5,
+              "good_share": 1.0,
+              "good_capture": 0.5,
+              "n_count": 0
+            },
+            {
+              "k": 10,
+              "good_share": 1.0,
+              "good_capture": 1.0,
+              "n_count": 0
+            },
+            {
+              "k": 20,
+              "good_share": 0.5,
+              "good_capture": 1.0,
+              "n_count": 4
+            }
+          ]
+        },
+        "holdout": {
+          "n": 8,
+          "n_good": 4,
+          "n_grade_n": 2,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "kappa_quadratic": 1.0,
+          "concordance": 1.0,
+          "spearman": 0.9938079899999065,
+          "calibration_mae": null,
+          "per_class": [
+            {
+              "label": "N",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            {
+              "label": "L",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            {
+              "label": "M",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            {
+              "label": "H",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            }
+          ],
+          "confusion": {
+            "labels": [
+              "N",
+              "L",
+              "M",
+              "H"
+            ],
+            "matrix": [
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          "at_k": [
+            {
+              "k": 5,
+              "good_share": 0.8,
+              "good_capture": 1.0,
+              "n_count": 0
+            },
+            {
+              "k": 10,
+              "good_share": 0.5,
+              "good_capture": 1.0,
+              "n_count": 2
+            },
+            {
+              "k": 20,
+              "good_share": 0.5,
+              "good_capture": 1.0,
+              "n_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "candidate_id": "c-sales",
+        "grader_kappa_quadratic": 0.9330954504906334,
+        "overall": {
+          "n": 30,
+          "n_good": 14,
+          "n_grade_n": 8,
+          "accuracy": 0.8666666666666667,
+          "macro_f1": 0.8666666666666667,
+          "kappa_quadratic": 0.8170731707317074,
+          "concordance": 0.8809523809523809,
+          "spearman": 0.8236326208913812,
+          "calibration_mae": null,
+          "per_class": [
+            {
+              "label": "N",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 8
+            },
+            {
+              "label": "L",
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6666666666666666,
+              "support": 8
+            },
+            {
+              "label": "M",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 6
+            },
+            {
+              "label": "H",
+              "precision": 0.6666666666666666,
+              "recall": 1.0,
+              "f1": 0.8,
+              "support": 8
+            }
+          ],
+          "confusion": {
+            "labels": [
+              "N",
+              "L",
+              "M",
+              "H"
+            ],
+            "matrix": [
+              [
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                6,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                8
+              ]
+            ]
+          },
+          "at_k": [
+            {
+              "k": 5,
+              "good_share": 1.0,
+              "good_capture": 0.35714285714285715,
+              "n_count": 0
+            },
+            {
+              "k": 10,
+              "good_share": 0.8,
+              "good_capture": 0.5714285714285714,
+              "n_count": 0
+            },
+            {
+              "k": 20,
+              "good_share": 0.7,
+              "good_capture": 1.0,
+              "n_count": 0
+            }
+          ]
+        },
+        "dev": {
+          "n": 22,
+          "n_good": 10,
+          "n_grade_n": 6,
+          "accuracy": 0.9090909090909091,
+          "macro_f1": 0.9142857142857143,
+          "kappa_quadratic": 0.8735632183908046,
+          "concordance": 0.9222222222222223,
+          "spearman": 0.8840447716867922,
+          "calibration_mae": null,
+          "per_class": [
+            {
+              "label": "N",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 6
+            },
+            {
+              "label": "L",
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "support": 6
+            },
+            {
+              "label": "M",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 4
+            },
+            {
+              "label": "H",
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1": 0.8571428571428571,
+              "support": 6
+            }
+          ],
+          "confusion": {
+            "labels": [
+              "N",
+              "L",
+              "M",
+              "H"
+            ],
+            "matrix": [
+              [
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6
+              ]
+            ]
+          },
+          "at_k": [
+            {
+              "k": 5,
+              "good_share": 1.0,
+              "good_capture": 0.5,
+              "n_count": 0
+            },
+            {
+              "k": 10,
+              "good_share": 0.8,
+              "good_capture": 0.8,
+              "n_count": 0
+            },
+            {
+              "k": 20,
+              "good_share": 0.5,
+              "good_capture": 1.0,
+              "n_count": 4
+            }
+          ]
+        },
+        "holdout": {
+          "n": 8,
+          "n_good": 4,
+          "n_grade_n": 2,
+          "accuracy": 0.75,
+          "macro_f1": 0.6666666666666666,
+          "kappa_quadratic": 0.6666666666666667,
+          "concordance": 0.75,
+          "spearman": 0.6324555320336759,
+          "calibration_mae": null,
+          "per_class": [
+            {
+              "label": "N",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            {
+              "label": "L",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2
+            },
+            {
+              "label": "M",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            {
+              "label": "H",
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 2
+            }
+          ],
+          "confusion": {
+            "labels": [
+              "N",
+              "L",
+              "M",
+              "H"
+            ],
+            "matrix": [
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          "at_k": [
+            {
+              "k": 5,
+              "good_share": 0.6,
+              "good_capture": 0.75,
+              "n_count": 0
+            },
+            {
+              "k": 10,
+              "good_share": 0.5,
+              "good_capture": 1.0,
+              "n_count": 2
+            },
+            {
+              "k": 20,
+              "good_share": 0.5,
+              "good_capture": 1.0,
+              "n_count": 2
+            }
+          ]
+        }
+      }
+    ],
+    "disagreements": [
+      {
+        "pair_id": "p-sales-15",
+        "candidate_id": "c-sales",
+        "job_id": "j-sales-15",
+        "job_title": "Director, Safety-Critical Accounts",
+        "candidate_name": "Maren Holt",
+        "gold_grade": "L",
+        "evaluated_grade": "H",
+        "score": 96,
+        "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade."
+      },
+      {
+        "pair_id": "p-sales-16",
+        "candidate_id": "c-sales",
+        "job_id": "j-sales-16",
+        "job_title": "Head of Specified Equipment Sales",
+        "candidate_name": "Maren Holt",
+        "gold_grade": "L",
+        "evaluated_grade": "H",
+        "score": 96,
+        "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade."
+      },
+      {
+        "pair_id": "p-sales-17",
+        "candidate_id": "c-sales",
+        "job_id": "j-sales-17",
+        "job_title": "Regional Director, Inspected Plant Sales",
+        "candidate_name": "Maren Holt",
+        "gold_grade": "L",
+        "evaluated_grade": "H",
+        "score": 96,
+        "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade."
+      },
+      {
+        "pair_id": "p-sales-18",
+        "candidate_id": "c-sales",
+        "job_id": "j-sales-18",
+        "job_title": "Senior Manager, Regulated OEM Sales",
+        "candidate_name": "Maren Holt",
+        "gold_grade": "L",
+        "evaluated_grade": "H",
+        "score": 96,
+        "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade."
+      }
+    ]
+  },
+  "records": [
+    {
+      "pair_id": "p-sales-01",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-01",
+      "job_title": "Director of Industrial Sales",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "M",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-01",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-02",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-02",
+      "job_title": "Head of OEM Sales",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-02",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-03",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-03",
+      "job_title": "Regional Sales Director, Process Equipment",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-03",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-04",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-04",
+      "job_title": "Senior Manager, Plant Accounts",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step -1 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-04",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-05",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-05",
+      "job_title": "Industrial Sales Lead",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step -1 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-05",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-06",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-06",
+      "job_title": "Director, Aftermarket Sales",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-06",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-07",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-07",
+      "job_title": "Sales Director, Valves and Pumps",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step -1 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "M",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-07",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-08",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-08",
+      "job_title": "Senior Industrial Account Director",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-08",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-09",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-09",
+      "job_title": "Vice President, Industrial Sales",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step +1 is a gap. Years are not counted separately from level. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 76,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-sales-09",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 76,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-sales-10",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-10",
+      "job_title": "VP, OEM Partnerships",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step +1 is a gap. Years are not counted separately from level. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 76,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-sales-10",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 76,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-sales-11",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-11",
+      "job_title": "Vice President, Capital Equipment",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step +1 is a gap. Years are not counted separately from level. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 76,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-sales-11",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 76,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-sales-12",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-12",
+      "job_title": "Industrial Sales Manager",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-sales-12",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-sales-13",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-13",
+      "job_title": "Key Account Manager, Heavy Industry",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "L",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-sales-13",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-sales-14",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-14",
+      "job_title": "Sales Manager, Municipal Plants",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-sales-14",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-sales-15",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-15",
+      "job_title": "Director, Safety-Critical Accounts",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-15",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-16",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-16",
+      "job_title": "Head of Specified Equipment Sales",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-16",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-17",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-17",
+      "job_title": "Regional Director, Inspected Plant Sales",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-17",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-18",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-18",
+      "job_title": "Senior Manager, Regulated OEM Sales",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-sales-18",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-sales-19",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-19",
+      "job_title": "Industrial Pursuit Manager",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "N",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-sales-19",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-sales-20",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-20",
+      "job_title": "Bid Lead, Process Equipment",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-sales-20",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-sales-21",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-21",
+      "job_title": "Account Director, Installed Base",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Adjacent function counts as a big gap. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-sales-21",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-sales-22",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-22",
+      "job_title": "Business Development Manager, Plants",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Adjacent function counts as a big gap. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-sales-22",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-sales-23",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-23",
+      "job_title": "Machine Learning Engineer, Plant Analytics",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Wrong function for this candidate.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-sales-23",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-sales-24",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-24",
+      "job_title": "Software Engineer, Pricing Tools",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Wrong function for this candidate.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-sales-24",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-sales-25",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-25",
+      "job_title": "Clinical Operations Lead",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Wrong function for this candidate.",
+      "grader_a": "N",
+      "grader_b": "L",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-sales-25",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-sales-26",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-26",
+      "job_title": "Industrial Sales, Cleared Site",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: clearance.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-sales-26",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-sales-27",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-27",
+      "job_title": "Cleared Account Director",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: clearance.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-sales-27",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-sales-28",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-28",
+      "job_title": "Licensed Plant Engineer, Sales",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: statutory licence.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-sales-28",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-sales-29",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-29",
+      "job_title": "Japan Desk, Industrial Sales",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: working language.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-sales-29",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-sales-30",
+      "candidate_id": "c-sales",
+      "candidate_name": "Maren Holt",
+      "job_id": "j-sales-30",
+      "job_title": "New Graduate Sales Program",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: new grad only.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-sales-30",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-ml-01",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-01",
+      "job_title": "Ranking Model Engineer",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "M",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-ml-01",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-ml-02",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-02",
+      "job_title": "ML Engineer, Search",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-ml-02",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-ml-03",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-03",
+      "job_title": "Machine Learning Engineer, Recommendations",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-ml-03",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-ml-04",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-04",
+      "job_title": "ML Engineer, Risk Scores",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-ml-04",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-ml-05",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-05",
+      "job_title": "Applied ML Engineer",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-ml-05",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-ml-06",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-06",
+      "job_title": "ML Engineer, Forecasting Models",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-ml-06",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-ml-07",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-07",
+      "job_title": "Machine Learning Engineer, Experiment Platform",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "M",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-ml-07",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-ml-08",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-08",
+      "job_title": "ML Engineer, Feature Store",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-ml-08",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-ml-09",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-09",
+      "job_title": "ML Engineer, Experiment Design",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-ml-09",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-ml-10",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-10",
+      "job_title": "Machine Learning Engineer, Study Planning",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-ml-10",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-ml-11",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-11",
+      "job_title": "ML Engineer, Metrics",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-ml-11",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-ml-12",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-12",
+      "job_title": "ML Engineer, Evaluation Plans",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-ml-12",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-ml-13",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-13",
+      "job_title": "Machine Learning Engineer, Test Design",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "L",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-ml-13",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-ml-14",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-14",
+      "job_title": "ML Engineer, Offline Studies",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-ml-14",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-ml-15",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-15",
+      "job_title": "Data Scientist, Ranking",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Adjacent function counts as a big gap. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 54,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-ml-15",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 54,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-ml-16",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-16",
+      "job_title": "Data Scientist, Growth",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Adjacent function counts as a big gap. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 54,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-ml-16",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 54,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-ml-17",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-17",
+      "job_title": "ML Platform Engineer",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-ml-17",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-ml-18",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-18",
+      "job_title": "ML Engineer, Pipelines",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-ml-18",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-ml-19",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-19",
+      "job_title": "Machine Learning Engineer, Batch Training",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "N",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-ml-19",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-ml-20",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-20",
+      "job_title": "ML Engineer, Orchestration",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-ml-20",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-ml-21",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-21",
+      "job_title": "Director of Machine Learning",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step +2 is a big gap. Years are not counted separately from level. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 54,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-ml-21",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 54,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-ml-22",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-22",
+      "job_title": "Head of ML Engineering",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step +2 is a big gap. Years are not counted separately from level. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 54,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-ml-22",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 54,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-ml-23",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-23",
+      "job_title": "Finance Reporting Analyst",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Wrong function for this candidate.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 24,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-ml-23",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 24,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-ml-24",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-24",
+      "job_title": "Industrial Sales Lead",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Wrong function for this candidate.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-ml-24",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-ml-25",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-25",
+      "job_title": "OEM Account Manager",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Wrong function for this candidate.",
+      "grader_a": "N",
+      "grader_b": "L",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-ml-25",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-ml-26",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-26",
+      "job_title": "ML Engineer, Cleared Facility",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: clearance.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-ml-26",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-ml-27",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-27",
+      "job_title": "Cleared ML Researcher",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: clearance.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-ml-27",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-ml-28",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-28",
+      "job_title": "Licensed Plant Modeler",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: statutory licence.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-ml-28",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-ml-29",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-29",
+      "job_title": "German-Language ML Engineer",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: working language.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-ml-29",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-ml-30",
+      "candidate_id": "c-ml",
+      "candidate_name": "Adrian Cho",
+      "job_id": "j-ml-30",
+      "job_title": "New Graduate ML Residency",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: new grad only.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-ml-30",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-grad-01",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-01",
+      "job_title": "Junior Software Engineer",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "M",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-grad-01",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-grad-02",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-02",
+      "job_title": "Software Engineer, New Grad",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-grad-02",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-grad-03",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-03",
+      "job_title": "Backend Engineer, Junior",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-grad-03",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-grad-04",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-04",
+      "job_title": "Software Engineer, Internal Tools",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-grad-04",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-grad-05",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-05",
+      "job_title": "Junior Engineer, APIs",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-grad-05",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-grad-06",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-06",
+      "job_title": "Software Engineer, First Role",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-grad-06",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-grad-07",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-07",
+      "job_title": "University Graduate Program, Software",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "M",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-grad-07",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-grad-08",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-08",
+      "job_title": "New Graduate Software Residency",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "H",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "H",
+      "grader_b": "H",
+      "score": 96,
+      "predicted_grade": "H",
+      "prediction": {
+        "pair_id": "p-grad-08",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 96,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "H"
+      },
+      "evaluated_grade": "H"
+    },
+    {
+      "pair_id": "p-grad-09",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-09",
+      "job_title": "Junior Frontend-Leaning Engineer",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-grad-09",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-grad-10",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-10",
+      "job_title": "Software Engineer, UI Track",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-grad-10",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-grad-11",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-11",
+      "job_title": "Junior Engineer, Web",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-grad-11",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-grad-12",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-12",
+      "job_title": "Software Engineer, Interface",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. One required item is unmet. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 73,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-grad-12",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 73,
+          "required_hit": 0.6667
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-grad-13",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-13",
+      "job_title": "Software Engineer",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step +1 is a gap. Years are not counted separately from level. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "L",
+      "score": 76,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-grad-13",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 76,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-grad-14",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-14",
+      "job_title": "Mid-level Backend Engineer",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "M",
+      "gold_score": null,
+      "reason": "Function is on target. Level step +1 is a gap. Years are not counted separately from level. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "M",
+      "grader_b": "M",
+      "score": 76,
+      "predicted_grade": "M",
+      "prediction": {
+        "pair_id": "p-grad-14",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 76,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "M"
+      },
+      "evaluated_grade": "M"
+    },
+    {
+      "pair_id": "p-grad-15",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-15",
+      "job_title": "Junior Software Engineer, Two Years",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years short by 100%, which is a big gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 54,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-grad-15",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 54,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-grad-16",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-16",
+      "job_title": "Software Engineer, Prior Experience",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years short by 100%, which is a big gap. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 54,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-grad-16",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 54,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-grad-17",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-17",
+      "job_title": "Senior Software Engineer",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step +2 is a big gap. Years are not counted separately from level. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 54,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-grad-17",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 54,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-grad-18",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-18",
+      "job_title": "Senior Backend Engineer",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step +2 is a big gap. Years are not counted separately from level. Every counted required item is met. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 54,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-grad-18",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 54,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-grad-19",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-19",
+      "job_title": "Junior Platform Engineer",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "N",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-grad-19",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-grad-20",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-20",
+      "job_title": "Software Engineer, Kubernetes",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-grad-20",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-grad-21",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-21",
+      "job_title": "Junior Engineer, Web Platform",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-grad-21",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-grad-22",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-22",
+      "job_title": "Software Engineer, Frontend Platform",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "L",
+      "gold_score": null,
+      "reason": "Function is on target. Level step 0 is comparable. Years are not a gap. 2 required items unmet, counted as two gaps. Preferred items do not change the grade.",
+      "grader_a": "L",
+      "grader_b": "L",
+      "score": 47,
+      "predicted_grade": "L",
+      "prediction": {
+        "pair_id": "p-grad-22",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 47,
+          "required_hit": 0.3333
+        },
+        "predicted_grade": "L"
+      },
+      "evaluated_grade": "L"
+    },
+    {
+      "pair_id": "p-grad-23",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-23",
+      "job_title": "Junior Software Engineer, Cleared Site",
+      "split": "holdout",
+      "employer_id": "emp-lowtide",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: clearance.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 24,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-grad-23",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 24,
+          "required_hit": 1.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-grad-24",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-24",
+      "job_title": "Industrial Sales Associate",
+      "split": "holdout",
+      "employer_id": "emp-sable",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Wrong function for this candidate.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-grad-24",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-grad-25",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-25",
+      "job_title": "OEM Sales Coordinator",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Wrong function for this candidate.",
+      "grader_a": "N",
+      "grader_b": "L",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-grad-25",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-grad-26",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-26",
+      "job_title": "Clinical Operations Assistant",
+      "split": "dev",
+      "employer_id": "emp-lampblack",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Wrong function for this candidate.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-grad-26",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-grad-27",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-27",
+      "job_title": "Care Coordination Assistant",
+      "split": "dev",
+      "employer_id": "emp-paperkite",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Wrong function for this candidate.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-grad-27",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-grad-28",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-28",
+      "job_title": "Junior Licensed Designer",
+      "split": "dev",
+      "employer_id": "emp-mossmeter",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: statutory licence.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-grad-28",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-grad-29",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-29",
+      "job_title": "Japanese-Language Software Engineer",
+      "split": "dev",
+      "employer_id": "emp-cedar",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Hard barrier: working language.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-grad-29",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    },
+    {
+      "pair_id": "p-grad-30",
+      "candidate_id": "c-grad",
+      "candidate_name": "Leona Varga",
+      "job_id": "j-grad-30",
+      "job_title": "Junior Ledger Analyst",
+      "split": "dev",
+      "employer_id": "emp-ironwharf",
+      "gold_grade": "N",
+      "gold_score": null,
+      "reason": "Wrong function for this candidate.",
+      "grader_a": "N",
+      "grader_b": "N",
+      "score": 14,
+      "predicted_grade": "N",
+      "prediction": {
+        "pair_id": "p-grad-30",
+        "run": {
+          "scorer": "heuristic",
+          "model_version": "heuristic-rubric@1",
+          "prompt_version": "v2",
+          "resume_version": "r1"
+        },
+        "scores": {
+          "score": 14,
+          "required_hit": 0.0
+        },
+        "predicted_grade": "N"
+      },
+      "evaluated_grade": "N"
+    }
+  ]
+}
