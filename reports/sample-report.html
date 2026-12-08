@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>goldeval report</title>
+<style>
+  body { margin: 0; background: #f4f1ea; color: #1c1917;
+         font: 15px/1.5 "Iowan Old Style", Palatino, Georgia, serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-weight: 600; letter-spacing: -0.02em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.15rem; margin-top: 2em; }
+  .banner { background: #fff; border: 1px solid #e7e5e4; padding: 10px 14px; }
+  .meta { color: #44403c; }
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .card { background: #fff; border: 1px solid #e7e5e4; padding: 10px 12px; }
+  .k { font: 12px/1.3 ui-sans-serif, system-ui, sans-serif; color: #57534e;
+        text-transform: uppercase; letter-spacing: 0.04em; }
+  .v { font-size: 1.4rem; }
+  table { border-collapse: collapse; width: 100%; background: #fff; }
+  th, td { border-bottom: 1px solid #e7e5e4; text-align: right; padding: 6px 8px;
+           font: 13px/1.4 ui-sans-serif, system-ui, sans-serif; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: #44403c; font-weight: 600; }
+  .diag { background: #e7f0ea; }
+  ul { padding-left: 1.1em; }
+  footer { margin-top: 2em; color: #57534e; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Interview-likelihood gold set</h1>
+  <p class="banner">Synthetic fixture. People, employers, and postings are invented. Figures describe this run only.</p>
+  <p class="meta">Scorer heuristic
+     · model heuristic-rubric@1
+     · prompt v2
+     · 90 pairs · grades from model
+     · 2026-12-08T10:22:22+00:00</p>
+  <div class="cards"><div class='card'><div class='k'>Accuracy</div><div class='v'>0.956</div></div><div class='card'><div class='k'>Quadratic kappa</div><div class='v'>0.935</div></div><div class='card'><div class='k'>Concordance</div><div class='v'>0.960</div></div><div class='card'><div class='k'>Spearman</div><div class='v'>0.931</div></div></div>
+  <h2>Per candidate</h2>
+  <p>The gate uses this table. Pooled concordance is not a gate.
+     N@20 is the count of gold grade N in that candidate's top 20.</p>
+  <table><thead><tr><th>candidate</th><th>n</th><th>accuracy</th><th>kappa</th><th>concordance</th><th>good@10</th><th>capture@10</th><th>N@20</th></tr></thead><tbody><tr><td>c-grad</td><td>30</td><td>1.000</td><td>1.000</td><td>1.000</td><td>1.000</td><td>0.714</td><td>0</td></tr><tr><td>c-ml</td><td>30</td><td>1.000</td><td>1.000</td><td>1.000</td><td>1.000</td><td>0.714</td><td>0</td></tr><tr><td>c-sales</td><td>30</td><td>0.867</td><td>0.817</td><td>0.881</td><td>0.800</td><td>0.571</td><td>0</td></tr></tbody></table>
+  <h2>Per class</h2>
+  <table><thead><tr><th>grade</th><th>precision</th><th>recall</th><th>F1</th><th>support</th></tr></thead><tbody><tr><td>N</td><td>1.000</td><td>1.000</td><td>1.000</td><td>24</td></tr><tr><td>L</td><td>1.000</td><td>0.833</td><td>0.909</td><td>24</td></tr><tr><td>M</td><td>1.000</td><td>1.000</td><td>1.000</td><td>18</td></tr><tr><td>H</td><td>0.857</td><td>1.000</td><td>0.923</td><td>24</td></tr></tbody></table>
+  <h2>Confusion</h2>
+  <p>Rows are the gold grade. Columns are the evaluated grade.</p>
+  <table><thead><tr><th>gold \ pred</th><th>N</th><th>L</th><th>M</th><th>H</th></tr></thead><tbody><tr><td>N</td><td class='diag'>24</td><td>0</td><td>0</td><td>0</td></tr><tr><td>L</td><td>0</td><td class='diag'>20</td><td>0</td><td>4</td></tr><tr><td>M</td><td>0</td><td>0</td><td class='diag'>18</td><td>0</td></tr><tr><td>H</td><td>0</td><td>0</td><td>0</td><td class='diag'>24</td></tr></tbody></table>
+  <h2>Dev and holdout</h2>
+  <p>Holdout employers are absent from dev. Cutpoints, if any, are fit on dev only.</p>
+  <table><thead><tr><th>split</th><th>n</th><th>accuracy</th><th>kappa</th><th>concordance</th></tr></thead><tbody><tr><td>dev</td><td>66</td><td>0.970</td><td>0.956</td><td>0.974</td></tr><tr><td>holdout</td><td>24</td><td>0.917</td><td>0.875</td><td>0.917</td></tr></tbody></table>
+  <h2>Graders and noise</h2>
+  <p>Quadratic weighted kappa, grader versus grader: 0.933.</p>
+  <p>Two passes on the same inputs. Grade agreement 1.000. Score MAE 0.00. Exact score agreement 1.000.</p>
+  <p>The scorer emitted a grade for every pair. No cutpoints were fit.</p>
+  <h2>Grade misses</h2>
+  <ul><li><code>p-sales-15</code> Maren Holt · Director, Safety-Critical Accounts: gold L, evaluated H, score 96. Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade.</li><li><code>p-sales-16</code> Maren Holt · Head of Specified Equipment Sales: gold L, evaluated H, score 96. Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade.</li><li><code>p-sales-17</code> Maren Holt · Regional Director, Inspected Plant Sales: gold L, evaluated H, score 96. Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade.</li><li><code>p-sales-18</code> Maren Holt · Senior Manager, Regulated OEM Sales: gold L, evaluated H, score 96. Function is on target. Level step 0 is comparable. Years are not a gap. A core required item is absent, which is a big gap. Every counted required item is met. Preferred items do not change the grade.</li></ul>
+  <footer>goldeval 0.1.0</footer>
+</main>
+</body>
+</html>

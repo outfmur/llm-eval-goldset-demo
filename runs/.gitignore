@@ -1,0 +1,6 @@
+# Local runs. The two checked-in files are the regression reference and the
+# example that the per-candidate gate is meant to catch.
+*
+!.gitignore
+!baseline-heuristic-v2.json
+!example-heuristic-v1.json
